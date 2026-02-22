@@ -1,0 +1,1 @@
+ALTER TABLE `permits` MODIFY COLUMN `issuedAt` datetime NOT NULL DEFAULT '2026-02-22 06:21:48.593';
